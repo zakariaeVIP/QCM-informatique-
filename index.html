@@ -1,0 +1,159 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans);color:var(--color-text-primary)}
+.hero{padding:2rem 0 1.5rem;border-bottom:0.5px solid var(--color-border-tertiary);margin-bottom:1.5rem}
+.hero-sub{font-size:13px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.5rem}
+.hero h1{font-size:22px;font-weight:500;margin-bottom:.5rem}
+.hero p{font-size:15px;color:var(--color-text-secondary);line-height:1.6}
+.obj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:1.25rem 0 2rem}
+.obj-card{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:.75rem 1rem;font-size:13px;color:var(--color-text-secondary);display:flex;align-items:center;gap:8px}
+.obj-card i{font-size:16px;color:var(--color-text-secondary);flex-shrink:0}
+.section{margin-bottom:2rem}
+.section-header{display:flex;align-items:center;gap:10px;margin-bottom:.75rem;padding-bottom:.5rem;border-bottom:0.5px solid var(--color-border-tertiary)}
+.section-num{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;flex-shrink:0}
+.section h2{font-size:16px;font-weight:500}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:var(--border-radius-md);margin-left:8px;vertical-align:middle}
+.badge-red{background:#FCEBEB;color:#A32D2D}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;padding:6px 10px;font-weight:500;font-size:12px;color:var(--color-text-secondary);border-bottom:0.5px solid var(--color-border-tertiary);background:var(--color-background-secondary)}
+td{padding:7px 10px;border-bottom:0.5px solid var(--color-border-tertiary);color:var(--color-text-primary);line-height:1.5;vertical-align:top}
+td:first-child{font-weight:500;white-space:nowrap;width:30%}
+code{font-family:var(--font-mono);font-size:12px;background:var(--color-background-secondary);padding:1px 5px;border-radius:4px}
+.fr-list{list-style:none;padding:0}
+.fr-list li{padding:5px 0;border-bottom:0.5px solid var(--color-border-tertiary);font-size:13px;display:flex;align-items:flex-start;gap:8px}
+.fr-list li:last-child{border-bottom:none}
+.fr-list li::before{content:"–";color:var(--color-text-secondary);flex-shrink:0}
+.n1{background:#EEEDFE;color:#534AB7} .n2{background:#E1F5EE;color:#0F6E56} .n3{background:#FAECE7;color:#993C1D}
+.n4{background:#FAEEDA;color:#854F0B} .n5{background:#E6F1FB;color:#185FA5} .n6{background:#EAF3DE;color:#3B6D11}
+.n7{background:#FBEAF0;color:#993556} .n8{background:#F1EFE8;color:#5F5E5A}
+</style>
+
+<h2 class="sr-only">Programme de révision QCM Concours Commun Technicien Informatique</h2>
+
+<div class="hero">
+  <div class="hero-sub">Concours commun · Technicien informatique</div>
+  <h1>QCM — Programme de révision</h1>
+  <p>Le QCM est identique pour tous les candidats, quelle que soit la spécialité visée. Il évalue les connaissances communes à tout technicien informatique.</p>
+  <div class="obj-grid">
+    <div class="obj-card"><i class="ti ti-cpu" aria-hidden="true"></i>Architecture & matériel</div>
+    <div class="obj-card"><i class="ti ti-terminal" aria-hidden="true"></i>Systèmes d'exploitation</div>
+    <div class="obj-card"><i class="ti ti-network" aria-hidden="true"></i>Réseaux informatiques</div>
+    <div class="obj-card"><i class="ti ti-code" aria-hidden="true"></i>Logique & algorithmes</div>
+    <div class="obj-card"><i class="ti ti-database" aria-hidden="true"></i>Bases de données & SQL</div>
+    <div class="obj-card"><i class="ti ti-shield" aria-hidden="true"></i>Culture générale IT</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n1">1</div>
+    <h2>Architecture matérielle et maintenance</h2>
+  </div>
+  <table>
+    <tr><th>Thème</th><th>Détails</th></tr>
+    <tr><td>Composants PC</td><td>CPU, RAM, disques HDD/SSD, carte mère, alimentation</td></tr>
+    <tr><td>Périphériques</td><td>Entrée/sortie, interfaces USB, HDMI, VGA, RJ45</td></tr>
+    <tr><td>BIOS / UEFI</td><td>Rôle, paramètres de base, séquence de démarrage</td></tr>
+    <tr><td>Stockage</td><td>MBR, GPT, RAID (notions simples)</td></tr>
+    <tr><td>Dépannage</td><td>Pannes fréquentes, outils de diagnostic</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n2">2</div>
+    <h2>Systèmes d'exploitation</h2>
+  </div>
+  <table>
+    <tr><th>Système</th><th>Points clés</th></tr>
+    <tr><td>Windows</td><td>Gestion des utilisateurs, permissions, tâches, services, événements</td></tr>
+    <tr><td>Linux</td><td>Commandes : <code>ls</code> <code>cd</code> <code>chmod</code> <code>grep</code> <code>ps</code> <code>top</code> — droits, processus</td></tr>
+    <tr><td>Général</td><td>Processus, threads, mémoire virtuelle, NTFS, ext4</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n3">3</div>
+    <h2>Réseaux informatiques<span class="badge badge-red">Très important</span></h2>
+  </div>
+  <table>
+    <tr><th>Thème</th><th>Détails</th></tr>
+    <tr><td>Modèles OSI / TCP-IP</td><td>Rôles des couches, encapsulation</td></tr>
+    <tr><td>Adressage IP</td><td>IPv4, classes, masque, sous-réseau, CIDR, passerelle par défaut</td></tr>
+    <tr><td>Protocoles essentiels</td><td>HTTP, HTTPS, FTP, DNS, DHCP, SMTP, POP3, ARP, ICMP (ping)</td></tr>
+    <tr><td>Matériel réseau</td><td>Switch, routeur, hub, bridge, pare-feu, AP, CPL</td></tr>
+    <tr><td>Sécurité réseau</td><td>Firewall, NAT, VPN, filtrage, DMZ</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n4">4</div>
+    <h2>Algorithmique et logique</h2>
+  </div>
+  <table>
+    <tr><th>Notion</th><th>Exemples</th></tr>
+    <tr><td>Variables</td><td>Types (entier, chaîne, booléen), constantes</td></tr>
+    <tr><td>Conditions</td><td>si/sinon, switch</td></tr>
+    <tr><td>Boucles</td><td>pour, tant que, répéter</td></tr>
+    <tr><td>Tableaux</td><td>Unidimensionnels, parcours</td></tr>
+    <tr><td>Fonctions</td><td>Paramètres, retour, portée des variables</td></tr>
+    <tr><td>Organigrammes</td><td>Lire un algorithme simple</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n5">5</div>
+    <h2>Développement web (bases)</h2>
+  </div>
+  <table>
+    <tr><th>Technologie</th><th>Éléments à connaître</th></tr>
+    <tr><td>HTML</td><td>Balises de base : div, p, a, img, table, formulaire</td></tr>
+    <tr><td>CSS</td><td>Sélecteurs, propriétés (couleur, marge, padding, flexbox)</td></tr>
+    <tr><td>JavaScript</td><td>Variables, fonctions, événements, DOM simple</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n6">6</div>
+    <h2>Bases de données et SQL</h2>
+  </div>
+  <table>
+    <tr><th>Thème</th><th>Détails</th></tr>
+    <tr><td>Modèle relationnel</td><td>Tables, lignes, colonnes, clé primaire, clé étrangère</td></tr>
+    <tr><td>Langage SQL</td><td>SELECT, INSERT, UPDATE, DELETE, WHERE, ORDER BY</td></tr>
+    <tr><td>Jointures</td><td>INNER JOIN, LEFT JOIN (notions simples)</td></tr>
+    <tr><td>Agrégation</td><td>COUNT, SUM, AVG, GROUP BY</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n7">7</div>
+    <h2>Culture générale informatique</h2>
+  </div>
+  <table>
+    <tr><th>Sujet</th><th>Exemples</th></tr>
+    <tr><td>Sécurité</td><td>Antivirus, pare-feu, phishing, mot de passe, chiffrement</td></tr>
+    <tr><td>Virtualisation</td><td>Hyperviseur, VM, conteneur (Docker – notion)</td></tr>
+    <tr><td>Cloud</td><td>IaaS, PaaS, SaaS (exemples simples)</td></tr>
+    <tr><td>Méthodologies</td><td>Cycle en V, Agile, UML (diagramme de classes simple)</td></tr>
+    <tr><td>Actualités</td><td>5G, IoT, IA, big data (définitions)</td></tr>
+  </table>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num n8">8</div>
+    <h2>Français technique et expression</h2>
+  </div>
+  <ul class="fr-list">
+    <li>Compréhension de texte (questions sur un petit paragraphe)</li>
+    <li>Vocabulaire technique (anglais/français : réseau, ordinateur, logiciel, serveur)</li>
+    <li>Orthographe et conjugaison de base</li>
+  </ul>
+</div>
